@@ -1,13 +1,13 @@
 ## Parameters
-| *Name* | Type | Description |
+| Name | Type | Description |
 |------|------|-------------|
 | `session` | 'SessionAnalytics' | The session data in which the streams will be read from and written too. |
 | `input_stream` | 'string' | The name of the stream that the filter will process. |
 | `output_stream` | 'string' | The name assigned to the returned output stream. |
 
-## Return Values
-| Name | Description |
-|------|-------------|
+## Returns
+| Name | Type | Description |
+|------|------|-------------|
 | `input_stream` | The stream that the filter will process. |
 | `output_stream_name` | The name assigned to the returned output stream. |
 
