@@ -10,8 +10,6 @@ Stream processor for generating a new filtered PPG stream from an input stream o
 ## Returns
 | Name | Type | Description |
 |------|------|-------------|
-| `input_stream` | The stream that the filter will process. |
-| `output_stream_name` | The name assigned to the returned output stream. |
 
 ```python    
 input_stream_data: pd.DataFrame = session.stream_data_dictionary[input_stream]
