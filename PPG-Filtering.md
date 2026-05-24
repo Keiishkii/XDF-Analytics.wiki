@@ -1,3 +1,7 @@
+### Parameters
+
+### Outputs
+
 ```python    
 input_stream_data: pd.DataFrame = session.stream_data_dictionary[input_stream]
 
