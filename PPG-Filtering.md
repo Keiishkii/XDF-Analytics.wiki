@@ -1,3 +1,5 @@
+Stream processor for generating a new filtered PPG stream from an input stream of raw PPG data. 
+
 ## Parameters
 | Name | Type | Description |
 |------|------|-------------|
