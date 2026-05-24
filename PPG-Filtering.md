@@ -1,4 +1,12 @@
-### Parameters
+## Parameters
+| Name | Description |
+|------|-------------|
+| `input_stream` | The stream that the filter will process. |
+| `output_stream_name` | The name assigned to the returned output stream. |
+
+
+
+
 
 ### Outputs
 
