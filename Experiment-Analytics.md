@@ -23,6 +23,9 @@ Some streams may also have been saved using an incorrect data type during record
 
 ---
 
+<details>
+<summary><strong>Show SessionAnalytics Source Code</strong></summary>
+
 ```python
 @dataclass
 class ExperimentAnalytics:
