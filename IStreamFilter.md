@@ -15,8 +15,6 @@ Custom filters can inherit from `IStreamFilter` and override `evaluate()` to imp
 
 ```python
 class IStreamFilter:
-    def __init__(self):
-        pass
-
+    def __init__(self): pass
     def evaluate(self, analytics: SessionAnalytics) -> SessionAnalytics:
         return analytics
