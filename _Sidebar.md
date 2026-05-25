@@ -17,7 +17,7 @@
 <details>
   <summary><strong>Stream Filters</strong></summary>
   <ul style="margin-left: 15px;">
-    <li style="margin: 4px 0;"><a href="/Keiishkii/XDF-Analytics/wiki/IStreamFilter">ISessionFilter</a></li>
+    <li style="margin: 4px 0;"><a href="/Keiishkii/XDF-Analytics/wiki/IStreamFilter">IStreamFilter</a></li>
     <li style="margin: 4px 0;"><a href="/Keiishkii/XDF-Analytics/wiki/Timestamp-Stream-Filter">Timestamp Stream Filter</a></li>
   </ul>
 </details>
