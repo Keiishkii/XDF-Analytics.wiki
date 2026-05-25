@@ -45,13 +45,12 @@ Each session is represented as a `SessionAnalytics` object containing:
 - Optional metadata regarding the streams and session recording
 
 ### 5. Stream Processing
-Once loaded, you can apply:
+Once loaded, processing can applied to these objects, spanning:
 
-- **Session filters** to include or exclude sessions  
+- **Session filters** to include or exclude sessions, such as required markers  
+- **Stream filters** to include or exclude entries in the streams, such as time bounds  
 - **Stream processors** to filter, combine, or transform streams  
-- **Analytics utilities** for computing derived values or exporting results  
-
-This modular design allows you to build complex analysis workflows from simple, reusable components.
+- **Analytics utilities** for previewing data and exporting results  
 
 
 
