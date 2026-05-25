@@ -8,14 +8,18 @@ Stream Processors can be used for tasks such as:
 
 They serve as modular building blocks that allow complex processing behaviour to be composed from simple, reusable components.
 
+---
 
 ```mermaid
 flowchart LR
-    A[Input Stream 1] --> P[Stream Processor]
-    B[Input Stream 2] --> P
-    P --> C[Output Stream 1]
-    P --> D[Output Stream 2]
-
-    subgraph Processor
-        P[Process:\n• Filtering\n• Combining\n• Analytics\n• Moving Windows]
+    subgraph Inputs
+        I[[⋯ Input Streams ⋯]]
     end
+
+    P[Stream Processor]
+
+    subgraph Outputs
+        O[[⋯ Output Streams ⋯]]
+    end
+
+    I --> P --> O
