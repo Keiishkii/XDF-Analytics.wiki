@@ -10,6 +10,8 @@ The library takes:
 and processes them into an **ExperimentAnalytics** object.  
 Each experiment contains multiple **SessionAnalytics**, and each session exposes a dictionary of named streams, represented as pandas DataFrames.
 
+---
+
 ## Getting Started
 
 ### 1. Configuration
@@ -27,8 +29,12 @@ This file specifies three key elements:
 
 Together, these fields allow the library to automatically locate your data, validate each session, and filter out incomplete or incompatible recordings before analysis begins.
 
+---
+
 ### 2. Data Loading
 The library then uses `pyxdf` to read each `.xdf` file into its the python environment. 
+
+---
 
 ### 3. Experiment Analytics
 All sessions are then reformatted into an `ExperimentAnalytics` object. This acts as the top‑level container and provides:
@@ -37,12 +43,16 @@ All sessions are then reformatted into an `ExperimentAnalytics` object. This act
 - Global metadata  
 - Tools for filtering, processing, and exporting data  
 
+---
+
 ### 4. Session Analytics
 Each session is represented as a `SessionAnalytics` object containing:
 
 - A **dictionary of streams**, keyed by stream name  
 - Each stream stored as a **DataFrame** with timestamps and values  
 - Optional metadata regarding the streams and session recording
+
+---
 
 ### 5. Stream Processing
 Once loaded, processing can applied to these objects, spanning:
