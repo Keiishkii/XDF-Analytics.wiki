@@ -42,7 +42,7 @@ Each session is represented as a `SessionAnalytics` object containing:
 
 - A **dictionary of streams**, keyed by stream name  
 - Each stream stored as a **DataFrame** with timestamps and values  
-- Optional metadata or derived metrics  
+- Optional metadata regarding the streams and session recording
 
 ### 5. Stream Processing
 Once loaded, you can apply:
