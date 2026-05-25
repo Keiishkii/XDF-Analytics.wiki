@@ -19,6 +19,8 @@ Any session that fails to meet these requirements is removed from the dataset, e
 
 After validation, a second cleanup stage is performed to reduce memory usage. All non‑essential streams are removed from each session, leaving only the streams explicitly defined as required. This is defined by the experimenter in the experiment’s JSON configuration. This ensures that subsequent analysis operates only on relevant data.
 
+Some streams may also have been saved using an incorrect data type during recording, such as a single float being stored as a one‑dimensional float array. These streams can be corrected during the preparation phase to ensure consistent and efficient processing later in the analysis pipeline.
+
 ---
 
 ```python
