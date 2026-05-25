@@ -86,7 +86,7 @@ These exports allow visualisation and analysis from external software.
 ---
 
 <details>
-<summary><strong>Show SessionAnalytics Source Code</strong></summary>
+<summary><strong>Show Source Code</strong></summary>
 
 ```python
 class SessionAnalytics:
