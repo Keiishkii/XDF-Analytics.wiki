@@ -85,7 +85,10 @@ These exports allow visualisation and analysis from external software.
 
 ---
 
-```
+<details>
+<summary><strong>Show SessionAnalytics Source Code</strong></summary>
+
+```python
 class SessionAnalytics:
     """
     An object used for representing a single session of XDF files.
