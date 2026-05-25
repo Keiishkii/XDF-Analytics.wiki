@@ -71,7 +71,7 @@ These functions are intended for exploratory analysis and debugging.
 
 ---
 
-## 📤 Exporting Data
+## 5. Exporting Data
 
 Session data can be exported for external analysis.
 
