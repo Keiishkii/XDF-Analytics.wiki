@@ -16,6 +16,9 @@ The filter works by:
 
 ---
 
+<details>
+<summary><strong>Show Source Code</strong></summary>
+
 ```python
 class ContainsMarkersSessionFilter(ISessionFilter):
     def __init__(self, marker_stream: str, marker_list: str | list[str]):
