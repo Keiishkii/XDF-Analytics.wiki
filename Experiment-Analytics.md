@@ -11,7 +11,7 @@ Filters are applied to ensure that each session meets the required criteria. The
 - A valid `.xdf` file must contain both the **"Marker"** and **"PPG_GRN"** streams.
 - The **"Marker"** stream must include specific markers, such as **"Block A Start"**.
 
-Any session that fails to meet these requirements is removed from the dataset, ensuring that only complete and reliable recordings proceed to analysis.
+Any session that fails to meet these requirements is removed from the dataset, ensuring that only complete recordings proceed to analysis.
 
 ---
 
