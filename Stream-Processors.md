@@ -1,5 +1,3 @@
-# Stream Processors Overview
-
 Stream Processors are lightweight processing pipelines designed to take one or more input streams, apply a defined operation, and produce one or more output streams. They provide a flexible mechanism for transforming, combining, or analysing data within the analytics framework.
 
 Stream Processors can be used for tasks such as:
