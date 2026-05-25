@@ -24,7 +24,7 @@ Some streams may also have been saved using an incorrect data type during record
 ---
 
 <details>
-<summary><strong>Show **ExperimentAnalytics** Source Code</strong></summary>
+<summary><strong>Show Source Code</strong></summary>
 
 ```python
 @dataclass
