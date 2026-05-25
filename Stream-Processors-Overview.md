@@ -16,10 +16,7 @@ flowchart LR
         I[[⋯ Input Streams ⋯]]
     end
 
-    P[Stream Processor]
-    subgraph Processor
-        P[Process:\n• Filtering\n• Combining\n• Analytics\n• Moving Windows]
-    end
+    P[Stream Processor: test]
 
     subgraph Outputs
         O[[⋯ Output Streams ⋯]]
