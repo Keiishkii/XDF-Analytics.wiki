@@ -10,6 +10,8 @@ At its core, an `IStreamFilter`:
 
 Custom filters can inherit from `IStreamFilter` and override `evaluate()` to implement specialised filtering logic while remaining compatible with the broader analytics pipeline.
 
+---
+
 <details>
 <summary><strong>Show Source Code</strong></summary>
 
