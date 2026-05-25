@@ -1,6 +1,6 @@
 # IStreamFilter Overview
 
-The **`IStreamFilter`** class defines the base interface for all stream‑filtering operations used within the XDF-Analytics library. It provides a consistent structure that allows different filtering options to be applied to a `SessionAnalytics` without requiring additional logic.
+The **`IStreamFilter`** class defines the base interface for all stream‑filtering operations used within the XDF-Analytics library. It provides a consistent structure that allows different filtering options to be applied to a `SessionAnalytics` object without requiring additional logic.
 
 At its core, an `IStreamFilter`:
 
