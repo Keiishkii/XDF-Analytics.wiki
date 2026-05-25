@@ -17,7 +17,7 @@ Any session that fails to meet these requirements is removed from the dataset, e
 
 ## 2. Stream Cleanup
 
-After validation, a second cleanup stage is performed to reduce memory usage. All non‑essential streams are removed from each session, leaving only the streams explicitly defined as required in the experiment’s JSON configuration. This ensures that subsequent analysis operates only on relevant data.
+After validation, a second cleanup stage is performed to reduce memory usage. All non‑essential streams are removed from each session, leaving only the streams explicitly defined as required. This is defined by the experimenter in the experiment’s JSON configuration. This ensures that subsequent analysis operates only on relevant data.
 
 ---
 
