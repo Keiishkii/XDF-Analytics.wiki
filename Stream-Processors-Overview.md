@@ -12,14 +12,18 @@ They serve as modular building blocks that allow complex processing behaviour to
 
 ```mermaid
 flowchart LR
+
     subgraph Inputs
-        I[[⋯ Input Streams ⋯]]
+        direction TB
+        I1[[Input Streams]]
     end
 
-    P[Stream Processor: test]
+    P[Stream Processor]
 
     subgraph Outputs
-        O[[⋯ Output Streams ⋯]]
+        direction TB
+        O1[[Output Streams]]
     end
 
-    I --> P --> O
+    I1 --> P
+    P --> O1
