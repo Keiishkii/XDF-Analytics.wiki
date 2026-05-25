@@ -16,6 +16,7 @@ The filter works by:
 
 ---
 
+<details>
 <summary><strong>Show Source Code</strong></summary>
 
 ```python
