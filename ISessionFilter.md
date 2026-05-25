@@ -1,8 +1,8 @@
 # ISessionFilter Overview
 
-The **`ISessionFilter `** class defines the base interface for all session‑filtering operations used within the XDF-Analytics library. It provides a consistent structure that allows different filtering options to be applied to an `ExperimentAnalytics` object without requiring additional logic.
+The **`ISessionFilter`** class defines the base interface for all session‑filtering operations used within the XDF-Analytics library. It provides a consistent structure that allows different filtering options to be applied to an `ExperimentAnalytics` object without requiring additional logic.
 
-At its core, an `ISessionFilter `:
+At its core, an `ISessionFilter`:
 
 - Acts as an abstract filter definition.
 - Exposes a single method, `evaluate(analytics)`, which receives a `ExperimentAnalytics` instance.
