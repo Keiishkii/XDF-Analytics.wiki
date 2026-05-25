@@ -9,6 +9,11 @@ This filter:
 
 It is particularly useful for isolating experimental blocks, trimming recordings, or analysing specific time‑bounded events within a session.
 
+---
+
+<details>
+<summary><strong>Show Source Code</strong></summary>
+
 ```python
 class TimestampStreamFilter(IStreamFilter):
     def __init__(self, start_timestamp: float, end_timestamp: float):
