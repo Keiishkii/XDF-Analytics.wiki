@@ -4,6 +4,7 @@
     <li style="margin: 4px 0;"><a href="/Keiishkii/XDF-Analytics/wiki">Overview</a></li>
     <li style="margin: 4px 0;"><a href="/Keiishkii/XDF-Analytics/wiki/Experiment-Analytics">Experiment Analytics</a></li>
     <li style="margin: 4px 0;"><a href="/Keiishkii/XDF-Analytics/wiki/Session-Analytics">Session Analytics</a></li>
+    <li style="margin: 4px 0;"><a href="/Keiishkii/XDF-Analytics/wiki/Stream">Stream</a></li>
   </ul>
 </details>
 <details>
