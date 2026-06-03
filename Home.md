@@ -2,7 +2,7 @@ The **XDF Analytics Library** is a modular framework for loading and analysing m
 
 ## How The Library Works
 
-The library takes:
+The library requires:
 
 - A **JSON configuration file** describing where your data is stored  
 - One or more **raw `.xdf` files** containing multi‑stream recordings  
