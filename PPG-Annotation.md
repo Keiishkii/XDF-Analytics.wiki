@@ -6,7 +6,7 @@ The Processors can be broken down too:
  - Re-centering the data by sampling the value at this 10 second mark by subtracting its value from the rest of the DataFrame - localising this to the new zero.
  - Clearing all input data between start and 10 seconds, replacing the samples with the 0 second value.
  - Creating a 'scipi' signal class object using the classes butter function.
- - - With an order 5 band filter of 1 to 12hz and sampling rate of 25hz
+   - With an order 5 band filter of 1 to 12hz and sampling rate of 25hz
  - Applying this filter to the dataset using the class 'filtfilt' function.   
  - Finally constructing the output DataFrame with the newly filtered data and returning it to the caller. 
 
