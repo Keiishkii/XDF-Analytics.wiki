@@ -1,6 +1,6 @@
-The Butterworth Filter stream process is used to filter and recenter raw PPG data. This takes in an intput stream and outputs the resulting output stream. 
+The **Butterworth Filter** stream processor cleans and recenters raw PPG data. It reads an **input stream**, applies a series of preprocessing and filtering steps, and writes the result to a new **output stream**.
 
-The Processors can be broken down too:
+### Processors Overview
  - Copying the input streams for non-destructive modification
  - Calculating row index for the data closest to 10 seconds. 
  - Re-centering the data by sampling the value at this 10 second mark by subtracting its value from the rest of the DataFrame - localising this to the new zero.
