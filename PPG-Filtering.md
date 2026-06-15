@@ -1,9 +1,9 @@
 The **Butterworth Filter** stream processor cleans and recenters raw PPG data. It reads an **input stream**, applies a series of preprocessing and filtering steps, and writes the result to a new **output stream**.
 
 ### Processors Overview
- - **Input Copying:** - The timestamp and value columns are duplicated to ensure all operations are non‑destructive.
- - **Zeroing Initial Segment:** - All samples from the start of the stream up to this index are set to zero.
- - **Recentering:** - The value at the 10‑second mark is subtracted from all subsequent samples, shifting the signal so that this point becomes the new zero reference.
+ - **Input Copying:** The timestamp and value columns are duplicated to ensure all operations are non‑destructive.
+ - **Zeroing Initial Segment:** All samples from the start of the stream up to this index are set to zero.
+ - **Recentering:** The value at the 10‑second mark is subtracted from all subsequent samples, shifting the signal so that this point becomes the new zero reference.
  - **Butterworth Band‑Pass Filter:**
    - A SciPy butter filter is created with:
      - Order: 5
