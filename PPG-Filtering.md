@@ -1,14 +1,16 @@
 The **Butterworth Filter** stream processor cleans and recenters raw PPG data. It reads an **input stream**, applies a series of preprocessing and filtering steps, and writes the result to a new **output stream**.
 
 ### Processors Overview
- - Copying the input streams for non-destructive modification
- - Calculating row index for the data closest to 10 seconds. 
- - Re-centering the data by sampling the value at this 10 second mark by subtracting its value from the rest of the DataFrame - localising this to the new zero.
- - Clearing all input data between start and 10 seconds, replacing the samples with the 0 second value.
- - Creating a 'scipi' signal class object using the classes butter function.
-   - With an order 5 band filter of 1 to 12hz and sampling rate of 25hz
- - Applying this filter to the dataset using the class 'filtfilt' function.   
- - Finally constructing the output DataFrame and adding it to the inputted 'SessionAnalytics' object. 
+ - **Input Copying** - The timestamp and value columns are duplicated to ensure all operations are non‑destructive.
+ - **Zeroing Initial Segment** - All samples from the start of the stream up to this index are set to zero.
+ - **Recentering** - The value at the 10‑second mark is subtracted from all subsequent samples, shifting the signal so that this point becomes the new zero reference.
+ - **Butterworth Band‑Pass Filter **
+   - A SciPy butter filter is created with:
+     - Order: 5
+     - Band: 1–12 Hz
+     - Sampling Rate: 25 Hz
+   - Applying this filter to the dataset using the class 'filtfilt' function.   
+ - **Output Construction** — A new DataFrame is created and stored in the SessionAnalytics object under the specified output stream name.
 
 ---
 
